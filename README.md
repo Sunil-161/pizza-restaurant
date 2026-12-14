@@ -2,7 +2,7 @@
 
 Responsive, accessible single-page restaurant site built with HTML, CSS and Bootstrap 5.
 
-**Live site:** https://YOUR-USERNAME.github.io/pizza-restaurant/
+**Live site:** https://pizza-restaurant-afqk.netlify.app/
 
 ## Files
 - `index.html`: page markup
